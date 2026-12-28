@@ -1,0 +1,18 @@
+{
+  "roles": {
+    "lintianci": {
+      "pingzhou": {
+        "scene": "平洲玉器老街",
+        "dir": "pingzhou/",
+        "source": "雅余博客 2024-11 实拍游记，非商业使用",
+        "shots": [
+          {"id": "laojie_1", "file": "laojie_1.jpg", "what": "老街牌坊", "note": "像游客打卡，慎用"},
+          {"id": "laojie_2", "file": "laojie_2.jpg", "what": "并排的玉器店铺", "note": "像路过顺手拍"},
+          {"id": "laojie_3", "file": "laojie_3.jpg", "what": "街上的行人车流", "note": "像路过顺手拍"},
+          {"id": "laojie_4", "file": "laojie_4.jpg", "what": "汇玉广场一带的商场", "note": "像路过顺手拍"},
+          {"id": "laojie_5", "file": "laojie_5.jpg", "what": "街边摆的玉器档", "note": "最像随手拍"}
+        ]
+      }
+    }
+  }
+}

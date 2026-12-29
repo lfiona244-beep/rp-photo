@@ -6,11 +6,148 @@
         "dir": "pingzhou/",
         "source": "雅余博客 2024-11 实拍游记，非商业使用",
         "shots": [
-          {"id": "laojie_1", "file": "laojie_1.jpg", "what": "老街牌坊", "note": "像游客打卡，慎用"},
-          {"id": "laojie_2", "file": "laojie_2.jpg", "what": "并排的玉器店铺", "note": "像路过顺手拍"},
-          {"id": "laojie_3", "file": "laojie_3.jpg", "what": "街上的行人车流", "note": "像路过顺手拍"},
-          {"id": "laojie_4", "file": "laojie_4.jpg", "what": "汇玉广场一带的商场", "note": "像路过顺手拍"},
-          {"id": "laojie_5", "file": "laojie_5.jpg", "what": "街边摆的玉器档", "note": "最像随手拍"}
+          {
+            "id": "laojie_1",
+            "file": "laojie_1.jpg",
+            "what": "老街牌坊",
+            "note": "像游客打卡，慎用"
+          },
+          {
+            "id": "laojie_2",
+            "file": "laojie_2.jpg",
+            "what": "并排的玉器店铺",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "laojie_3",
+            "file": "laojie_3.jpg",
+            "what": "街上的行人车流",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "laojie_4",
+            "file": "laojie_4.jpg",
+            "what": "汇玉广场一带的商场",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "laojie_5",
+            "file": "laojie_5.jpg",
+            "what": "街边摆的玉器档",
+            "note": "最像随手拍"
+          }
+        ]
+      },
+      "yuehu": {
+        "scene": "映月湖公园",
+        "dir": "yuehu/",
+        "source": "美篇《映月湖公园》2026-12-10 实拍",
+        "shots": [
+          {
+            "id": "yuehu_1",
+            "file": "yuehu_1.jpg",
+            "what": "映月湖公园的景石，石上红字「映月湖」",
+            "note": "像游客打卡，慎用"
+          },
+          {
+            "id": "yuehu_2",
+            "file": "yuehu_2.jpg",
+            "what": "湖边的红柱凉亭",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "yuehu_3",
+            "file": "yuehu_3.jpg",
+            "what": "公园里的山水浮雕景墙",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "yuehu_4",
+            "file": "yuehu_4.jpg",
+            "what": "冬天湖里的残荷",
+            "note": "十二月拍的，季节对得上"
+          }
+        ]
+      },
+      "pingzhougongyuan": {
+        "scene": "平洲公园",
+        "dir": "pingzhougongyuan/",
+        "source": "美篇《佛山平洲公园》实拍",
+        "shots": [
+          {
+            "id": "pzgy_1",
+            "file": "pzgy_1.jpg",
+            "what": "平洲公园大门",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "pzgy_2",
+            "file": "pzgy_2.jpg",
+            "what": "公园里的长廊",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "pzgy_3",
+            "file": "pzgy_3.jpg",
+            "what": "公园里的大榕树",
+            "note": "像路过顺手拍"
+          },
+          {
+            "id": "pzgy_4",
+            "file": "pzgy_4.jpg",
+            "what": "公园里的林荫路",
+            "note": "像路过顺手拍"
+          }
+        ]
+      },
+      "qiandenghu": {
+        "scene": "千灯湖",
+        "dir": "qiandenghu/",
+        "source": "美篇《美丽的千灯湖市政公园夜景》实拍",
+        "shots": [
+          {
+            "id": "qdhy_1",
+            "file": "qdhy_1.jpg",
+            "what": "千灯湖的灯带拱桥夜景",
+            "note": "晚上拍的"
+          },
+          {
+            "id": "qdhy_2",
+            "file": "qdhy_2.jpg",
+            "what": "千灯湖的灯桥栏杆",
+            "note": "晚上拍的"
+          },
+          {
+            "id": "qdhy_3",
+            "file": "qdhy_3.jpg",
+            "what": "千灯湖公园的入口门楼",
+            "note": "傍晚拍的"
+          },
+          {
+            "id": "qdhy_4",
+            "file": "qdhy_4.jpg",
+            "what": "千灯湖的红拱门和灯笼",
+            "note": "晚上拍的"
+          }
+        ]
+      },
+      "huicai": {
+        "scene": "自己做的河南烩菜",
+        "dir": "huicai/",
+        "source": "搜狐《实拍河南地道大烩菜》2019",
+        "shots": [
+          {
+            "id": "huicai_1",
+            "file": "huicai_1.jpg",
+            "what": "一碗河南烩菜",
+            "note": "像自己做的"
+          },
+          {
+            "id": "huicai_2",
+            "file": "huicai_2.jpg",
+            "what": "烩菜配烧饼",
+            "note": "像自己做的"
+          }
         ]
       }
     }
